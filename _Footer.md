@@ -55,3 +55,5 @@ Me gustan mucho los temas relacionados a la arquitectura de software. Actualment
 (https://github.com/ICM2025/GoTer/blob/main/Documentacion/Diagrama%20de%20Clases.pdf)
 - MockUps
 (https://github.com/ICM2025/GoTer/blob/main/Documentacion/MockUps.pdf)
+Nuevos MockUps:
+https://www.figma.com/design/XA8cukr9elfOe6QGnklC5i/Untitled?node-id=14-1145&t=i9zztWuSMbQkftQJ-1
