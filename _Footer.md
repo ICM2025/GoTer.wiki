@@ -48,10 +48,12 @@ Me gustan mucho los temas relacionados a la arquitectura de software. Actualment
 ## 📄 Documentación 
 
 - Casos de Uso
-(https://github.com/ICM2025/GoTer/blob/main/Documentacion/CasosDeUso.pdf)
+(https://github.com/ICM2025/GoTer/blob/devops/Documentacion/Casos%20De%20Uso.pdf)
 - Diagrama de Casos de Uso
-(https://github.com/ICM2025/GoTer/blob/main/Documentacion/Diagrama%20Casos%20de%20Uso.pdf)
+(https://github.com/ICM2025/GoTer/blob/devops/Documentacion/Diagrama%20Casos%20de%20Uso%201.pdf)
 - Diagrama de Clases
 (https://github.com/ICM2025/GoTer/blob/main/Documentacion/Diagrama%20de%20Clases.jpg)
 - MockUps
-(https://github.com/ICM2025/GoTer/blob/main/Documentacion/MockUps.pdf)
+(https://github.com/ICM2025/GoTer/blob/devops/Documentacion/MockUps.pdf)
+- Diagrama Base de Datos
+(https://github.com/ICM2025/GoTer/blob/devops/Documentacion/Diagrama%20Base%20de%20Datos.png)
